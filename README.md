@@ -3,6 +3,8 @@
 Fix for the **stuck black square** that the [Typeless](https://typeless.io)
 dictation app sometimes leaves pinned on top of the screen on Windows.
 
+![Before / after illustration](docs/preview.svg)
+
 🇬🇧 English below · 🇮🇹 Italiano più sotto
 
 ![status: working](https://img.shields.io/badge/status-working-brightgreen)
